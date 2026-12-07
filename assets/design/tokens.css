@@ -1,0 +1,9 @@
+:root{--space-4:4px;--space-8:8px;--space-12:12px;--space-16:16px;--space-24:24px;--space-32:32px;--space-48:48px;--space-64:64px;--font-display:"Archivo Black";--font-ui:"Archivo";--font-reading:"Newsreader";--font-data:ui-monospace,monospace;--grid:12;--mobile-grid:4;--reading:62ch;--border:1px;--radius:0;--motion:140ms;--focus:3px;--perforation:2px dashed;}
+:root, [data-mode=light]{--paper:#F7F5EF;--text:#201F1D;--error:#9D202E;--warning:#775100;--success:#215D44;}
+[data-mode=dark]{--paper:#191A19;--text:#F7F5EF;--error:#FFA3AD;--warning:#F4CF73;--success:#84E5B8;}
+[data-palette="01"]{--dominant:#FF7856;--ink:#211E1C;--complement:#FFF0D7;}
+[data-palette="02"]{--dominant:#243BFF;--ink:#F5F3E9;--complement:#DFFF48;}
+[data-palette="03"]{--dominant:#E52D35;--ink:#151515;--complement:#F5E9D7;}
+[data-palette="04"]{--dominant:#D4EF48;--ink:#20231E;--complement:#F4F3E8;}
+[data-palette="05"]{--dominant:#B9A5F5;--ink:#251B35;--complement:#F7F1DC;}
+[data-palette="08"]{--dominant:#111111;--ink:#F6F4EC;--complement:#25E6B0;}

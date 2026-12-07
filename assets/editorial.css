@@ -1,0 +1,56 @@
+/* The authoring surface and article folds share the reader tokens. */
+.atelier { max-width: 70rem; padding: 2rem clamp(1rem, 3vw, 2rem) 4rem; margin-inline: auto; overflow-wrap: anywhere; }
+.atelier-head h1 { font: 700 clamp(2.6rem, 6vw, 4.65rem)/1.02 var(--serif); letter-spacing: -.06em; margin: .2rem 0 .5rem; }
+.atelier-head p { color: var(--muted); margin: 0 0 1.6rem; }
+.atelier h2 { font: 700 clamp(1.45rem, 3vw, 2.15rem)/1.18 var(--serif); margin: 0 0 .65rem; }
+.atelier h3 { font: 700 1.32rem/1.26 var(--serif); margin: 0 0 .65rem; }
+.atelier-start { border-block: 1px solid var(--line); padding-block: 1.15rem; }
+.ed-notice { padding: .55rem .7rem; background: var(--soft); }
+.atelier-article { display: flex; justify-content: space-between; gap: .8rem 1.5rem; flex-wrap: wrap; margin-block: 1.3rem .6rem; align-items: baseline; }
+.atelier-article p { margin: 0 0 .32rem; }
+.atelier-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1rem; }
+.atelier-column { min-width: 0; }
+.atelier-column section { background: var(--field); border: 1px solid var(--line); padding: 1rem; margin-bottom: 1rem; }
+.atelier label { display: block; font-size: .92rem; font-weight: 690; margin: .55rem 0 .26rem; }
+.atelier input:not([type=file]), .atelier textarea, .atelier select, .ed-thread input, .ed-thread select {
+  max-width: 100%; padding: .48rem .6rem; border: 1px solid var(--line); color: var(--text); background: var(--field); border-radius: .2rem;
+}
+.atelier input[type=file] { max-width: 100%; }
+#block-choice, #interaction-type, .ed-fields > select, .ed-fields > input, .ed-fields > textarea { width: 100%; }
+.atelier select:not([multiple]), .ed-thread select { min-height: 44px; }
+.atelier-excerpt { max-height: 15rem; overflow: auto; padding: .65rem .75rem; background: var(--soft); margin: .7rem 0 .1rem; }
+.ed-edit-list, .ed-series, .ed-trail { list-style: none; padding: 0; margin: .45rem 0; }
+.ed-edit-list li, .ed-trail li, .ed-series li { padding: .55rem 0; border-top: 1px solid var(--line); }
+.ed-edit-list small { display: block; color: var(--muted); }
+.ed-edit-list .row { margin: 0; }
+.ed-stage { color: var(--action); font-weight: 700; }
+.atelier iframe { width: 100%; height: min(60vh, 37rem); border: 1px solid var(--line); background: var(--paper); }
+.atelier fieldset { border: 1px solid var(--line); min-inline-size: 0; margin: .75rem 0; padding: .6rem; }
+.ed-row-fields + .ed-row-fields { border-top: 1px solid var(--line); }
+#edit-message { color: var(--error); }
+#edit-message:empty { display: none; }
+.ed-fold { color: var(--text); border-left: 2px solid var(--line); padding-left: .85rem; }
+.ed-thread summary { font-size: .98rem; padding-block: .62rem; }
+.ed-fold p { margin: .35rem 0 .5rem; }
+.ed-fold h3 { font-size: 1rem; margin: .2rem 0 .45rem; }
+.ed-sources, .ed-fold form { font: .94rem/1.5 var(--sans); }
+.ed-sources { margin-top: 1.5rem; border-top: 1px solid var(--line); }
+.ed-sources li p { margin: .1rem 0 .6rem; }
+.ed-params, .ed-compare { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr)); gap: .8rem; }
+.ed-params input { display: block; width: 100%; }
+.ed-compare section { min-width: 0; padding-top: .55rem; border-top: 1px solid var(--line); }
+.ed-trail time { color: var(--action); font-weight: 700; }
+.ed-series li > div { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .35rem; }
+.ed-series meter { display: block; width: 100%; height: 1.1rem; }
+.ed-result { font-weight: 720; }
+.ed-thread .row { margin-block: .35rem 0; }
+.ed-thread .status { margin-top: .1rem; }
+@media (max-width: 47rem) {
+  .atelier-grid { grid-template-columns: 1fr; }
+  .atelier iframe { height: 65vh; }
+  .ed-compare { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 23rem) {
+  .ed-params { grid-template-columns: 1fr; }
+}

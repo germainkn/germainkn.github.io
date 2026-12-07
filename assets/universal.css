@@ -1,0 +1,22 @@
+.reader-tools { display: flex; flex-wrap: wrap; column-gap: .75rem; align-items: center; }
+.reader-tools .link-button { white-space: normal; }
+.personal-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: .55rem; }
+.personal-tools label { display: block; font-size: .88rem; margin-block: .35rem; }
+.personal-tools label input:not([type=checkbox]), .personal-tools label select, .personal-tools label textarea { display: block; width: 100%; }
+.personal-entry { border-top: 1px solid var(--line); margin-top: .65rem; padding-top: .5rem; overflow-wrap: anywhere; }
+.personal-entry h4, .personal-entry p { margin: .25rem 0; }
+.personal-entry a, .personal-entry button { margin-right: .4rem; }
+.personal-entry blockquote { max-height: 7rem; overflow: auto; }
+.corpus-index { list-style: none; padding: 0; }
+.corpus-index li { padding: .8rem 0; border-top: 1px solid var(--line); }
+.corpus-index span { display: block; }
+.story > aside[data-block] a { display: inline-block; margin-inline-start: .35em; }
+.ed-trail meter { display: block; width: 100%; }
+.ed-sheet { overflow-x: auto; margin: .75rem 0; }
+.ed-sheet td:first-child, .ed-sheet th:first-child { text-align: left; }
+.ed-sheet td { padding-inline: .5em; }
+.ed-model-settings { border-top: 1px solid var(--line); margin-top: .75rem; padding-block: .5rem; }
+@media (max-width: 40rem) {
+  .mast > div { gap: .55rem; }
+  .reader-tools { font-size: .87rem; }
+}
