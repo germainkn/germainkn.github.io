@@ -8,31 +8,33 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="COSMIK">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="La lettre COSMIK"><meta property="og:description" content="Recevez les nouveaux articles de COSMIK par courriel. Gratuite, sans publicité, désinscription en un clic.">
-<meta property="og:url" content="https://cosmikmedia.com/newsletter"><meta name="twitter:card" content="summary"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action https://839c7888.sibforms.com">
-<meta name="referrer" content="strict-origin-when-cross-origin"><link rel="stylesheet" href="/assets/public-site.css">
-<link rel="alternate" type="application/rss+xml" title="COSMIK" href="/feed.xml">
+<meta property="og:url" content="https://cosmikmedia.com/newsletter"><meta name="twitter:card" content="summary"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://839c7888.sibforms.com; base-uri 'none'; form-action https://839c7888.sibforms.com">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="alternate" type="application/rss+xml" title="COSMIK" href="/feed.xml"><script type="module" src="/assets/lettre.js"></script>
 <link rel="icon" href="/assets/design/compact.svg">
 <script type="module" src="/assets/mode.js"></script>
 <link rel="stylesheet" href="/assets/design/tokens.css"><link rel="stylesheet" href="/assets/design/inks.css">
 <link rel="stylesheet" href="/assets/lecture.css"><link rel="stylesheet" href="/assets/editorial.css">
 <link rel="stylesheet" href="/assets/universal.css"><link rel="stylesheet" href="/assets/tirage.css">
-
+<link rel="stylesheet" href="/assets/public-site.css">
 
 </head><body class="public-site"><a class="skip" href="#lecture">Aller au contenu</a><header class="mast"><div class="mast-line"><div class="mast-brand">
 <a class="wordmark" href="/" aria-label="COSMIK, accueil"><img class="mark-light" src="/assets/design/press.svg" width="202" height="52" alt="COSMIK">
 <img class="mark-dark" src="/assets/design/press-inverse.svg" width="202" height="52" alt=""></a>
 <span class="mast-description">Journal de culture<br>et de technologie</span></div>
-<div class="reader-tools"><a href="/">À la une</a><a href="/articles">Articles</a><a href="/newsletter" aria-current="page">Lettre COSMIK</a><a href="/a-propos">À propos</a><button type="button" class="link-button mode-control" id="reading-mode" hidden>Apparence</button></div></div></header><main id="lecture" tabindex="-1" class="edition-wrap public-page"><h1>La lettre COSMIK</h1>
+<div class="reader-tools"><a href="/">À la une</a><a href="/articles">Articles</a><a href="/a-propos">À propos</a><a class="nav-letter" href="/newsletter" aria-label="Recevoir la lettre" aria-current="page"><span class="nav-wide">Recevoir la lettre</span><span class="nav-narrow">Lettre</span></a><button type="button" class="link-button mode-control" id="reading-mode" hidden>Apparence</button></div></div></header><main id="lecture" tabindex="-1" class="edition-wrap public-page letter-page"><p class="edition-label">Par courriel</p><h1>La lettre COSMIK</h1>
 <p class="lead-deck">Les nouveaux articles de COSMIK, par courriel. Gratuite, sans publicité.</p>
-<form class="signup" id="inscription-lettre" method="post" action="https://839c7888.sibforms.com/serve/MUIFAKteOV365g4Do6mttWduhpxK9f5IgKMOzsT84qSLCZ7nr5YVgw0-vS6q7UtC3ib28tKempytszNNCxL3TK3kJZjTBU8VsETo5xktJlKyvLBkxXZ6SZb2NMkrL1NWWWJiUqshwjVcbG6TQzmm1flwGZJ7yAu5DdpWOZHt4VqjUSs1LjlTgu0EyEl4mrxZRl-_nY7V3tZp_66F2A==" target="_blank" rel="noopener">
-<label for="inscription-lettre-email">Adresse électronique</label>
-<div class="signup-row"><input id="inscription-lettre-email" name="EMAIL" type="email" autocomplete="email" required placeholder="vous@exemple.fr">
-<button class="edition-button" type="submit">S’inscrire</button></div>
+<div class="letter-box" data-palette="04"><form class="signup" id="inscription-lettre" method="post" action="https://839c7888.sibforms.com/serve/MUIFAKteOV365g4Do6mttWduhpxK9f5IgKMOzsT84qSLCZ7nr5YVgw0-vS6q7UtC3ib28tKempytszNNCxL3TK3kJZjTBU8VsETo5xktJlKyvLBkxXZ6SZb2NMkrL1NWWWJiUqshwjVcbG6TQzmm1flwGZJ7yAu5DdpWOZHt4VqjUSs1LjlTgu0EyEl4mrxZRl-_nY7V3tZp_66F2A==" data-signup data-next="/inscription/verification">
+<label for="inscription-lettre-email">Votre adresse électronique</label>
+<div class="signup-row"><input id="inscription-lettre-email" name="EMAIL" type="email" autocomplete="email" inputmode="email" required placeholder="vous@exemple.fr" aria-describedby="inscription-lettre-etat inscription-lettre-note">
+<button class="signup-button" type="submit">S’inscrire</button></div>
 <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" class="signup-trap" aria-hidden="true">
 <input type="hidden" name="locale" value="fr">
-<p class="signup-note">Vous recevrez un courriel pour confirmer votre inscription. Désinscription en un clic dans chaque envoi. <a href="/confidentialite">Confidentialité</a></p></form>
+<p class="signup-status" id="inscription-lettre-etat" role="status" aria-live="polite"></p>
+<p class="signup-note" id="inscription-lettre-note">Un courriel vous demandera de confirmer. Désinscription en un clic. <a href="/confidentialite">Confidentialité</a></p></form></div>
 <h2>Ce que vous recevez</h2>
 <ul><li>Les articles publiés par COSMIK, à leur parution.</li><li>Aucun message commercial de tiers. Votre adresse n’est ni vendue ni partagée.</li>
-<li>Un lien de désinscription dans chaque envoi.</li></ul></main><footer class="edition-footer public-footer"><div class="edition-wrap"><a href="/">COSMIK</a>
+<li>Un lien de désinscription dans chaque envoi.</li></ul>
+<p class="state-note">Un souci avec le courriel de confirmation ? <a href="/inscription/aide">Voir l’aide</a>.</p></main><footer class="edition-footer public-footer"><div class="edition-wrap"><a href="/">COSMIK</a>
 <a href="/articles">Articles</a><a href="/newsletter">Lettre COSMIK</a><a href="/a-propos">À propos</a>
 <a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a></div></footer></body></html>
