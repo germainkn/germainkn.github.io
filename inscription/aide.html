@@ -8,7 +8,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="COSMIK">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Un problème avec votre inscription ?"><meta property="og:description" content="Un problème avec votre inscription ?">
-<meta property="og:url" content="https://cosmikmedia.com/inscription/aide"><meta name="twitter:card" content="summary"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://839c7888.sibforms.com; base-uri 'none'; form-action https://839c7888.sibforms.com">
+<meta property="og:url" content="https://cosmikmedia.com/inscription/aide"><meta name="twitter:card" content="summary"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src https://839c7888.sibforms.com; base-uri 'none'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="alternate" type="application/rss+xml" title="COSMIK" href="/feed.xml"><script type="module" src="/assets/lettre.js"></script>
 <link rel="icon" href="/assets/design/compact.svg">
@@ -29,12 +29,11 @@
 <p>Un second clic sur le lien ne change rien : votre inscription reste enregistrée. Si vous ne recevez pas la lettre, regardez dans les courriers indésirables.</p>
 <h2>Aucun courriel de confirmation</h2>
 <p>Attendez quelques minutes, vérifiez les courriers indésirables et l’onglet Promotions, puis recommencez avec une adresse vérifiée.</p>
-<h2>Recommencer l’inscription</h2><form class="signup" id="inscription-aide" method="post" action="https://839c7888.sibforms.com/serve/MUIFAKteOV365g4Do6mttWduhpxK9f5IgKMOzsT84qSLCZ7nr5YVgw0-vS6q7UtC3ib28tKempytszNNCxL3TK3kJZjTBU8VsETo5xktJlKyvLBkxXZ6SZb2NMkrL1NWWWJiUqshwjVcbG6TQzmm1flwGZJ7yAu5DdpWOZHt4VqjUSs1LjlTgu0EyEl4mrxZRl-_nY7V3tZp_66F2A==" data-signup data-next="/inscription/verification">
+<h2>Recommencer l’inscription</h2><form class="signup" id="inscription-aide" method="get" action="/inscription/sans-script" data-signup="https://839c7888.sibforms.com/serve/MUIFAKteOV365g4Do6mttWduhpxK9f5IgKMOzsT84qSLCZ7nr5YVgw0-vS6q7UtC3ib28tKempytszNNCxL3TK3kJZjTBU8VsETo5xktJlKyvLBkxXZ6SZb2NMkrL1NWWWJiUqshwjVcbG6TQzmm1flwGZJ7yAu5DdpWOZHt4VqjUSs1LjlTgu0EyEl4mrxZRl-_nY7V3tZp_66F2A==" data-next="/inscription/verification">
 <label for="inscription-aide-email">Adresse électronique</label>
-<div class="signup-row"><input id="inscription-aide-email" name="EMAIL" type="email" autocomplete="email" inputmode="email" required placeholder="vous@exemple.fr" aria-describedby="inscription-aide-etat inscription-aide-note">
+<div class="signup-row"><input id="inscription-aide-email" type="email" autocomplete="email" inputmode="email" required placeholder="vous@exemple.fr" aria-describedby="inscription-aide-etat inscription-aide-note">
 <button class="signup-button" type="submit">S’inscrire</button></div>
-<input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" class="signup-trap" aria-hidden="true">
-<input type="hidden" name="locale" value="fr">
+<input type="text" value="" tabindex="-1" autocomplete="off" class="signup-trap" aria-hidden="true">
 <p class="signup-status" id="inscription-aide-etat" role="status" aria-live="polite"></p>
 <p class="signup-note" id="inscription-aide-note">Un courriel vous demandera de confirmer. Désinscription en un clic. <a href="/confidentialite">Confidentialité</a></p></form>
 <h2>Nous écrire</h2><p><a href="mailto:newsletter@cosmikmedia.com">newsletter@cosmikmedia.com</a></p></main><footer class="edition-footer public-footer"><div class="edition-wrap"><a href="/">COSMIK</a>
